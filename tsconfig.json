@@ -1,0 +1,8 @@
+{
+    "compilerOptions":{
+        "outDir": "js",//biên dịch vào thư mục js
+        "target": "es6",//Cho phép biên dịch ts thành kiểu es6
+        "module": "commonjs",//CommonJS là tiêu chuẩn được dử dụng trong nodejs để sd với các module
+        "removeComments": true, // Xoá các comment khi biên dịch sang js
+    }
+}
